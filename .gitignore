@@ -1,0 +1,11 @@
+.DS_Store
+.superpowers/
+.worktrees/
+tmp/
+node_modules/
+dist/
+output/
+data/backups/
+PDF 版简历.pdf
+Word 版简历.docx
+简历照片.png
